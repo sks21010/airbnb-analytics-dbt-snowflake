@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Credentials
+profiles.yml
+
+target/
+dbt_packages/
+logs/
+
+.vscode/settings.json
